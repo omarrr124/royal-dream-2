@@ -4,5 +4,5 @@ node_modules/
 .env*.local
 .DS_Store
 Thumbs.db
-# Duplicate of public/assets/rd/menu-dishes-white-bg/
-menu-dishes-white-bg/
+# Duplicate of public/assets/rd/menu-dishes-white-bg/ (root only)
+/menu-dishes-white-bg/
