@@ -771,6 +771,9 @@
       if (trigger) {
         e.preventDefault();
         e.stopImmediatePropagation();
+        if (typeof window.__rdCloseMobileMenu === 'function') {
+          window.__rdCloseMobileMenu();
+        }
         const wrap = outer.querySelector('.side-menu-wrap');
         const isOpen = wrap && wrap.classList.contains('active');
         setDrawer(!isOpen);
@@ -967,9 +970,67 @@
     initMenuSearch();
     initMap();
     initReservationButtons();
+    initMobileMenu();
     initPopupLinks();
     initForms();
     initGlobalOrderDrawer();
+  }
+
+  function initMobileMenu() {
+    const btn = document.querySelector('.menu-button');
+    const hdr = document.querySelector('header.header');
+    const mob = document.querySelector('.mob-menu');
+    if (!btn || !hdr || !mob) return;
+
+    let closeBtn = mob.querySelector('.rd-mob-close');
+    if (!closeBtn) {
+      closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'rd-mob-close';
+      closeBtn.setAttribute('aria-label', 'Close navigation menu');
+      closeBtn.innerHTML = '&times;';
+      mob.appendChild(closeBtn);
+    }
+
+    function setOpen(open) {
+      hdr.classList.toggle('overlay-active', open);
+      document.body.classList.toggle('menu-active', open);
+      mob.classList.toggle('is-open', open);
+      mob.style.display = open ? 'block' : 'none';
+      const icon = btn.querySelector('.animated-icon1');
+      if (icon) icon.classList.toggle('open', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    }
+
+    window.__rdCloseMobileMenu = () => setOpen(false);
+
+    closeBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      setOpen(false);
+    });
+
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      setOpen(!mob.classList.contains('is-open'));
+    }, true);
+
+    btn.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        setOpen(!mob.classList.contains('is-open'));
+      }
+    }, true);
+
+    mob.addEventListener('click', (e) => {
+      if (e.target.closest('a')) setOpen(false);
+    }, true);
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mob.classList.contains('is-open')) setOpen(false);
+    });
   }
 
   if (document.readyState === 'loading') {
