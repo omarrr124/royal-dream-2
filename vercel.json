@@ -1,7 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "outputDirectory": "public",
-  "trailingSlash": true,
   "redirects": [
     { "source": "/fwala", "destination": "/grills-seafood/", "permanent": true },
     { "source": "/fwala/", "destination": "/grills-seafood/", "permanent": true },
