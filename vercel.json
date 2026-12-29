@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/fwala", "destination": "/grills-seafood/", "permanent": true },
+    { "source": "/fwala/", "destination": "/grills-seafood/", "permanent": true },
+    { "source": "/fwala-2", "destination": "/family-catering/", "permanent": true },
+    { "source": "/fwala-2/", "destination": "/family-catering/", "permanent": true },
+    { "source": "/business-lunch", "destination": "/vip-lounge/", "permanent": true },
+    { "source": "/business-lunch/", "destination": "/vip-lounge/", "permanent": true },
+    { "source": "/kids-menu", "destination": "/book-menu/", "permanent": true },
+    { "source": "/kids-menu/", "destination": "/book-menu/", "permanent": true },
+    { "source": "/business-lunch-1", "destination": "/chef-selection/", "permanent": true },
+    { "source": "/business-lunch-1/", "destination": "/chef-selection/", "permanent": true }
+  ]
+}

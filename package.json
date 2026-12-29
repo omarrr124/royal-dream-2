@@ -1,0 +1,13 @@
+{
+  "name": "royal-dream-restaurant",
+  "version": "1.0.0",
+  "description": "Royal Dream Restaurant (رويال دريم) — Authentic Arabic & Yemeni Fine Dining in Bukit Bintang, Kuala Lumpur, Malaysia",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

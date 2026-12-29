@@ -1,0 +1,82 @@
+[
+  {
+    "id": "GRB-SC5TQQ",
+    "kind": "reservation",
+    "timestamp": "2026-12-27T05:22:36.677Z",
+    "payload": {
+      "date": "2026-12-27",
+      "guests": "2",
+      "period": "Lunch",
+      "seating": "Main Dining Room",
+      "time": "1:00 PM",
+      "name": "QA Test User",
+      "phone": "+971 50 123 4567",
+      "email": "qa@example.com",
+      "notes": "Test booking note"
+    }
+  },
+  {
+    "id": "GRB-23EEN1",
+    "kind": "reservation",
+    "timestamp": "2026-12-27T05:27:00.934Z",
+    "payload": {
+      "date": "2026-12-30",
+      "guests": "2",
+      "period": "Lunch",
+      "seating": "Garden Terrace",
+      "time": "1:00 PM",
+      "name": "Test Guest",
+      "phone": "+971501234567",
+      "email": "test@example.com",
+      "notes": "QA test booking"
+    }
+  },
+  {
+    "id": "GRB-W7AV0F",
+    "kind": "enquiry",
+    "timestamp": "2026-12-27T05:29:13.367Z",
+    "payload": {
+      "_wpcf7": "130",
+      "_wpcf7_version": "6.1.5",
+      "_wpcf7_locale": "en_US",
+      "_wpcf7_unit_tag": "wpcf7-f130-o1",
+      "_wpcf7_container_post": "0",
+      "_wpcf7_posted_data_hash": "",
+      "_wpcf7cf_hidden_group_fields": "[]",
+      "_wpcf7cf_hidden_groups": "[]",
+      "_wpcf7cf_visible_groups": "[]",
+      "_wpcf7cf_repeaters": "[]",
+      "_wpcf7cf_steps": "{}",
+      "_wpcf7cf_options": "{\"form_id\":130,\"conditions\":[],\"settings\":{\"animation\":\"yes\",\"animation_intime\":200,\"animation_outtime\":200,\"conditions_ui\":\"normal\",\"notice_dismissed\":false,\"repeater_remove_button\":\"bottom\"}}",
+      "_wpcf7_recaptcha_response": "",
+      "Name": "QA Tester",
+      "email": "test@example.com",
+      "message": "Testing Contact Us form submission.",
+      "acceptance": "1"
+    }
+  },
+  {
+    "id": "GRB-L57LVJ",
+    "kind": "newsletter",
+    "timestamp": "2026-12-27T05:35:44.339Z",
+    "payload": {
+      "email": "qa@gerbou.test"
+    }
+  },
+  {
+    "id": "RD-2YNTCN",
+    "kind": "reservation",
+    "timestamp": "2026-12-27T07:16:29.652Z",
+    "payload": {
+      "date": "2026-12-30",
+      "guests": "2 People",
+      "period": "Dinner",
+      "seating": "Royal Blue VIP Lounge",
+      "time": "7:30 PM",
+      "name": "QA Royal Test",
+      "phone": "+60123456789",
+      "email": "qa@royaldream.test",
+      "notes": ""
+    }
+  }
+]

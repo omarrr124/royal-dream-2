@@ -1,0 +1,46 @@
+{
+  "routes": [
+    "/",
+    "/about-us/",
+    "/bakery-pizza/",
+    "/beverages/",
+    "/book-menu/",
+    "/breakfast/",
+    "/catering/",
+    "/chef-selection/",
+    "/contact-us/",
+    "/custom-package/",
+    "/design-story/",
+    "/desserts/",
+    "/event-enquiry-form/",
+    "/events/",
+    "/family-catering/",
+    "/farm-to-table/",
+    "/grills-seafood/",
+    "/location/",
+    "/lunch-dinner/",
+    "/marketing-collaborations/",
+    "/media-center/",
+    "/our-team/",
+    "/press-media-enquiries/",
+    "/starters/",
+    "/supper-club/",
+    "/sustainability/",
+    "/sustainably-sourced-locally-farms/",
+    "/table-reservation/",
+    "/vip-lounge/"
+  ],
+  "legacy_redirects": {
+    "/fwala/": "/grills-seafood/",
+    "/fwala-2/": "/family-catering/",
+    "/business-lunch/": "/vip-lounge/",
+    "/business-lunch-1/": "/chef-selection/",
+    "/kids-menu/": "/book-menu/"
+  },
+  "asset_counts": {
+    "css": 37,
+    "js": 37,
+    "fonts": 31,
+    "media": 1596
+  }
+}
